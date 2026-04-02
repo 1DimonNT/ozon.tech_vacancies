@@ -1,0 +1,16 @@
+{
+  "base": {
+    "project": "ozon.tech_vacancies",
+    "environment": "Jenkins",
+    "comment": "API and UI tests",
+    "reportLink": "${BUILD_URL}",
+    "language": "ru",
+    "allureFolder": "allure-report",
+    "enableChart": true
+  },
+  "telegram": {
+    "token": "YOUR_BOT_TOKEN",
+    "chat": "YOUR_CHAT_ID",
+    "replyTo": ""
+  }
+}

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+.pytest_cache/
+allure-results/
+allure-report/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
