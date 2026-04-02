@@ -9,8 +9,8 @@
     "enableChart": true
   },
   "telegram": {
-    "token": "YOUR_BOT_TOKEN",
-    "chat": "YOUR_CHAT_ID",
+    "token": "8695170262:AAH_NQKvzbq_osUuTf79qqEw6yhjIKAGWSE",
+    "chat": "-1003714431007",
     "replyTo": ""
   }
 }
